@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+	<title>Quote ++</title>
+
+	<!-- Vendor Styles -->
+	<link rel="stylesheet" href="assets/vendor/bootstrap-3.3.7/css/bootstrap.min.css">
+	<link rel="stylesheet" href="assets/vendor/Magnific-Popup/dist/magnific-popup.css">
+
+	<!-- App Styles -->
+	<link rel="stylesheet" href="assets/css/bundle.css">
+</head>
+
+<body>
+	<div class="wrapper">
+		<div class="quote">
+			<div class="quote-content">
+				<h4>Quote ++</h4>
+
+				<div class="quote-pages">
+				</div><!-- /.quote-pages -->
+
+				<div class="quote-page-template">
+					<div class="table-quote">
+						<table class="table table-striped table-bordered table-body">
+							<thead>
+								<tr>
+									<td colspan="4">Page name:</td>
+								</tr>
+							</thead>
+
+							<tbody>
+								<tr>
+									<td colspan="4">
+										<input type="text" class="quote-page-name form-control" value="Homepage">
+
+										<a href="#" class="quote-remove-page">
+											<i class="glyphicon glyphicon-plus-sign"></i>
+										</a>
+									</td>
+								</tr>
+
+								<tr>
+									<td colspan="4">Page type:</td>
+								</tr>
+
+								<tr>
+									<td>
+										<div class="radio">
+											<input type="radio" class="quotePage" name="page" id="homepage" data-page="homepage" checked="">
+
+											<label for="homepage">Home page</label>
+										</div><!-- /.radio -->
+									</td>
+
+									<td>
+										<div class="radio">
+											<input type="radio" class="quotePage" name="page" id="innerpage" data-page="innerpage">
+
+											<label for="innerpage">Inner page</label>
+										</div><!-- /.radio -->
+									</td>
+
+									<td>
+										<div class="radio">
+											<input type="radio" class="quotePage" name="page" id="popup" data-page="popup">
+
+											<label for="popup">Popup</label>
+										</div><!-- /.radio -->
+									</td>
+
+									<td>
+										<div class="radio">
+											<input type="radio" class="quotePage" name="page" id="free" data-page="free">
+
+											<label for="free">Free page</label>
+										</div><!-- /.radio -->
+									</td>
+								</tr>
+
+								<tr>
+									<td>Section Name:</td>
+									<td>MicroTX Count:</td>
+									<td>Sections Count:</td>
+									<td>Actions:</td>
+								</tr>
+
+								<tr class="quote-extra">
+									<td>Header + Footer</td>
+
+									<td class="quote-qty">
+										<div class="qty">
+											<button class="btn btn-danger qty-less">-</button>
+
+											<input type="text" class="form-control qty-field" value="0">
+
+											<button class="btn btn-success qty-more">+</button>
+										</div><!-- /.qty -->
+									</td>
+
+									<td class="quote-result">
+										<span>0.0</span>
+										section/s
+
+										<em></em>
+									</td>
+
+									<td>
+										<button class="btn btn-default quote-no-extra">Remove H&amp;F</button>
+									</td>
+								</tr>
+
+								<tr class="quote-section quote-section-static">
+									<td>
+										<input type="text" class="quote-name form-control" value="Section 1:">
+									</td>
+
+									<td class="quote-qty">
+										<div class="qty">
+											<button class="btn btn-danger qty-less">-</button>
+
+											<input type="text" class="form-control qty-field" value="0">
+
+											<button class="btn btn-success qty-more">+</button>
+										</div><!-- /.qty -->
+									</td>
+
+									<td class="quote-result">
+										<span>0.0</span>
+										section/s
+									</td>
+
+									<td>
+										<button class="btn btn-default quote-new-row">New Section</button>
+									</td>
+								</tr>
+
+								<tr class="quote-template">
+									<td>
+										<input type="text" class="quote-name form-control" value="Section 1:">
+									</td>
+
+									<td class="quote-qty">
+										<div class="qty">
+											<button class="btn btn-danger qty-less">-</button>
+
+											<input type="text" class="form-control qty-field" value="0">
+
+											<button class="btn btn-success qty-more">+</button>
+										</div><!-- /.qty -->
+									</td>
+
+									<td class="quote-result">
+										<span>0.0</span>
+										section/s
+									</td>
+
+									<td>
+										<button class="btn btn-default quote-new-row">New Section</button>
+
+										<button class="btn btn-danger quote-remove-row">X</button>
+									</td>
+								</tr><!-- /.js-template -->
+							</tbody>
+						</table>
+
+						<table class="table table-bordered table-total">
+							<tr class="info">
+								<td>Sub Total Sections:</td>
+								<td>&nbsp;</td>
+								<td class="quote-subtotal"></td>
+								<td>&nbsp;</td>
+							</tr>
+
+							<tr class="success">
+								<td>Total Price:</td>
+								<td>&nbsp;</td>
+								<td class="quote-total"></td>
+								<td>&nbsp;</td>
+							</tr>
+						</table>
+					</div><!-- /.table -->
+				</div><!-- /.quote-page -->
+
+				<div class="quote-actions">
+					<button class="btn btn-success quote-summary-toggle">Submit project</button>
+					<button class="btn btn-info quote-submit">Next Page</button>
+				</div><!-- /.table-actions -->
+
+				<div class="quote-hint">
+					<h5>Hotkeys:</h5>
+					<dl>
+						<dt>Enter</dt>
+						<dd>New Section</dd>
+
+						<dt>+</dt>
+						<dd>Last section MicroTX increace</dd>
+
+						<dt>-</dt>
+						<dd>Last section MicroTX decreace</dd>
+					</dl>
+				</div><!-- /.quote-hint -->
+
+				<div class="quote-summary quote-summary-hidden">
+					<div class="quote-summary-head">
+						<h3>Summary:</h3>
+					</div><!-- /.quote-summary-head -->
+
+					<div class="quote-summary-body"></div><!-- /.quote-summary-body -->
+
+					<div class="quote-summary-actions">
+						<button class="btn btn-info js-clipboard" data-clipboard-target=".quote-summary-body">Copy to clipboard</button>
+					</div><!-- /.quote-summary-actions -->
+				</div><!-- /.quote-summary -->
+			</div><!-- /.quote-content -->
+
+			<div class="quote-aside">
+				<table class="table table-striped table-bordered">
+					<tr>
+						<th colspan="2"><h4>Legend</h4></th>
+					</tr>
+
+					<tr>
+						<td><strong>Element</strong></td>
+						<td><strong>Value</strong></td>
+					</tr>
+					<tr>
+						<td><a class="has-lightbox" href="https://rfc.2c-studio.com/quoting/html/examples/micro/title.jpg">title/sub title</a></td>
+						<td>1 micro</td>
+					</tr>
+					<tr>
+						<td><a href="https://rfc.2c-studio.com/quoting/html/examples/micro/p.jpg" class="has-lightbox">paragraph/text (single line)</a></td>
+						<td>1 micro</td>
+					</tr>
+					<tr>
+						<td><a href="https://rfc.2c-studio.com/quoting/html/examples/micro/list.jpg" class="has-lightbox">list ul/ol</a></td>
+						<td>1 micro</td>
+					</tr>
+					<tr>
+						<td><a href="https://rfc.2c-studio.com/quoting/html/examples/micro/image.jpg" class="has-lightbox">image (bg/tag)</a></td>
+						<td>1 micro</td>
+					</tr>
+					<tr>
+						<td><a href="https://rfc.2c-studio.com/quoting/html/examples/micro/icon.jpg" class="has-lightbox">icon/arrow/custom bullet</a></td>
+						<td>1 micro</td>
+					</tr>
+					<tr>
+						<td><a href="https://rfc.2c-studio.com/quoting/html/examples/micro/icon-text.jpg" class="has-lightbox">icon + text/link (single line)</a></td>
+						<td>1 micro</td>
+					</tr>
+					<tr>
+						<td>
+							<a href="https://rfc.2c-studio.com/quoting/html/examples/micro/form.jpg" class="has-lightbox">
+								<strong>Form elements</strong>
+							</a>
+						</td>
+						<td></td>
+					</tr>
+					<tr>
+						<td>label</td>
+						<td>1 micro</td>
+					</tr>
+					<tr>
+						<td>input</td>
+						<td>1 micro</td>
+					</tr>
+					<tr>
+						<td>textarea</td>
+						<td>1 micro</td>
+					</tr>
+					<tr>
+						<td>select</td>
+						<td>2 micro</td>
+					</tr>
+					<tr>
+						<td>checkbox</td>
+						<td>2 micro</td>
+					</tr>
+					<tr>
+						<td>radio</td>
+						<td>2 micro</td>
+					</tr>
+					<tr>
+						<td>
+							<a href="https://rfc.2c-studio.com/quoting/html/examples/micro/btn.jpg" class="has-lightbox">
+								<strong>Buttons</strong>
+							</a>
+						</td>
+						<td></td>
+					</tr>
+					<tr>
+						<td>btn with text</td>
+						<td>1 micro</td>
+					</tr>
+					<tr>
+						<td>btn with icon or arrow</td>
+						<td>1 micro</td>
+					</tr>
+					<tr>
+						<td>btn with text and icon or arrow</td>
+						<td>1 micro</td>
+					</tr>
+					<tr>
+						<td>
+							<a href="https://rfc.2c-studio.com/quoting/html/examples/micro/nav-tabs.jpg" class="has-lightbox">
+								<strong>Nav/Tabs</strong>
+							</a>
+						</td>
+						<td></td>
+					</tr>
+					<tr>
+						<td>navigation list basic (text only)</td>
+						<td>2 micro</td>
+					</tr>
+					<tr>
+						<td>tabs</td>
+						<td>2 micro</td>
+					</tr>
+					<tr>
+						<td>
+							<a href="https://rfc.2c-studio.com/quoting/html/examples/micro/slider.jpg" class="has-lightbox">
+								<strong>Slider</strong>
+							</a>
+						</td>
+						<td></td>
+					</tr>
+					<tr>
+						<td>slider without controls</td>
+						<td>+2 micro</td>
+					</tr>
+					<tr>
+						<td>slider with arrows or dots</td>
+						<td>+2 micro</td>
+					</tr>
+					<tr>
+						<td>slider with arrow and dots</td>
+						<td>+3 micro</td>
+					</tr>
+
+					<tr>
+						<td><strong>Other</strong></td>
+						<td></td>
+					</tr>
+
+					<tr>
+						<td><a href="https://rfc.2c-studio.com/quoting/html/examples/micro/list-images.jpg" class="has-lightbox">list with icons/images</a></td>
+						<td>2 micro</td>
+					</tr>
+					<tr>
+						<td><a href="https://rfc.2c-studio.com/quoting/html/examples/micro/socials.jpg" class="has-lightbox">socials (with/without text) two or more icons</a></td>
+						<td>2 micro</td>
+					</tr>
+					<tr>
+						<td><a href="https://rfc.2c-studio.com/quoting/html/examples/micro/dd.jpg" class="has-lightbox">simple dropdown</a></td>
+						<td>2 micro</td>
+					</tr>
+					<tr>
+						<td><a href="https://rfc.2c-studio.com/quoting/html/examples/micro/list-items.jpg" class="has-lightbox">list of items/sections (single row)</a></td>
+						<td>+2 micro</td>
+					</tr>
+					<tr>
+						<td><a href="https://rfc.2c-studio.com/quoting/html/examples/micro/grid-items.jpg" class="has-lightbox">grid of items/sections (multiply rows)</a></td>
+						<td>+2 micro</td>
+					</tr>
+					<tr>
+						<td><a href="https://rfc.2c-studio.com/quoting/html/examples/micro/table.jpg" class="has-lightbox">table layout</a></td>
+						<td>+4 micro</td>
+
+					</tr>
+					<tr>
+						<td><a href="https://rfc.2c-studio.com/quoting/html/examples/micro/shapes.jpg" class="has-lightbox">shape</a></td>
+						<td>1 micro</td>
+					</tr>
+					<tr>
+						<td>embed code (google maps, youtube, vimeo, etc)</td>
+						<td>1 micro</td>
+					</tr>
+				</table>
+			</div><!-- /.quote-aside -->
+		</div><!-- /.quote -->
+	</div><!-- /.wrapper -->
+
+	<script src="assets/vendor/jquery-1.12.4.min.js"></script>
+<script src="assets/vendor/clipboard.min.js"></script>
+<script src="assets/vendor/Magnific-Popup/dist/jquery.magnific-popup.min.js"></script>
+<script src="assets/vendor/bootstrap-3.3.7/js/bootstrap.min.js"></script>
+
+<!-- App JS -->
+<script src="assets/js/bundle.js"></script>
+
+</body>
+</html>

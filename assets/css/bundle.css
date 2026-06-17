@@ -1,0 +1,650 @@
+/* ------------------------------------------------------------ *\
+  Vendor
+\* ------------------------------------------------------------ */
+/* ------------------------------------------------------------ *\
+	Generic
+\* ------------------------------------------------------------ */
+/* ------------------------------------------------------------ *\
+	Base
+\* ------------------------------------------------------------ */
+html {
+  overflow-y: scroll;
+}
+h1[class],
+h2[class],
+h3[class],
+h4[class],
+h5[class],
+h6[class],
+h1:last-child,
+h2:last-child,
+h3:last-child,
+h4:last-child,
+h5:last-child,
+h6:last-child,
+p:last-child,
+ul:last-child,
+ol:last-child,
+dl:last-child,
+table:last-child,
+blockquote:last-child {
+  margin-bottom: 0;
+}
+/* ------------------------------------------------------------ *\
+	Fonts
+\* ------------------------------------------------------------ */
+/* ------------------------------------------------------------ *\
+	Helpers
+\* ------------------------------------------------------------ */
+/*  Clear  */
+.clear:after {
+  content: "";
+  line-height: 0;
+  display: table;
+  clear: both;
+}
+/*  Notext  */
+.notext {
+  white-space: nowrap;
+  text-indent: 100%;
+  text-shadow: none;
+  overflow: hidden;
+}
+.notext-old {
+  font-size: 0;
+  line-height: 0;
+  text-indent: -4000px;
+}
+/*  Hidden  */
+[hidden],
+.hidden {
+  display: none;
+}
+/*  Alignleft  */
+.alignleft {
+  float: left;
+}
+/*  Alignright  */
+.alignright {
+  float: right;
+}
+/*  Disabled  */
+[disabled],
+.disabled {
+  cursor: default;
+}
+/*  Grid  */
+.cols {
+  margin: 0 -15px;
+}
+.col {
+  float: left;
+  width: 100%;
+  padding: 0 15px;
+}
+.col-1of2 {
+  width: 50%;
+}
+/*  Responsive Helpers  */
+.visible-xs-block,
+.visible-xs-inline,
+.visible-xs-inline-block,
+.visible-sm-block,
+.visible-sm-inline,
+.visible-sm-inline-block,
+.visible-md-block,
+.visible-md-inline,
+.visible-md-inline-block,
+.visible-lg-block,
+.visible-lg-inline,
+.visible-lg-inline-block {
+  display: none !important;
+}
+/* ------------------------------------------------------------ *\
+	Reset
+\* ------------------------------------------------------------ */
+*,
+*:before,
+*:after {
+  padding: 0;
+  margin: 0;
+  outline: 0;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+}
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+menu,
+nav,
+section,
+summary,
+main {
+  display: block;
+}
+html {
+  tap-highlight-color: rgba(0, 0, 0, 0);
+}
+body {
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-font-smoothing: antialiased;
+  font-smoothing: antialiased;
+  -webkit-text-size-adjust: none;
+     -moz-text-size-adjust: none;
+      -ms-text-size-adjust: none;
+          text-size-adjust: none;
+}
+img,
+iframe,
+video,
+audio,
+object {
+  max-width: 100%;
+}
+img,
+iframe {
+  border: 0 none;
+}
+img {
+  height: auto;
+  display: inline-block;
+  vertical-align: middle;
+}
+b,
+strong {
+  font-weight: bold;
+}
+address {
+  font-style: normal;
+}
+svg:not(:root) {
+  overflow: hidden;
+}
+a,
+button,
+input[type=submit],
+input[type=button],
+input[type=reset],
+input[type=file],
+input[type=image],
+label[for] {
+  cursor: pointer;
+}
+a[href^=tel],
+button[disabled],
+input[disabled],
+textarea[disabled],
+select[disabled] {
+  cursor: default;
+}
+button::-moz-focus-inner,
+input::-moz-focus-inner {
+  padding: 0;
+  border: 0;
+}
+input[type=text],
+input[type=password],
+input[type=date],
+input[type=datetime],
+input[type=datetime-local],
+input[type=month],
+input[type=week],
+input[type=email],
+input[type=number],
+input[type=search],
+input[type=tel],
+input[type=time],
+input[type=url],
+input[type=color],
+textarea,
+a[href^=tel] {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+}
+input[type=search]::-webkit-search-cancel-button,
+input[type=search]::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+textarea {
+  overflow: auto;
+  -webkit-overflow-scrolling: touch;
+  overflow-scrolling: touch;
+}
+button,
+input,
+optgroup,
+select,
+textarea {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-font-smoothing: antialiased;
+  font-smoothing: antialiased;
+}
+button,
+select {
+  text-transform: none;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+nav ul,
+nav ol {
+  list-style: none outside none;
+}
+/* ------------------------------------------------------------ *\
+	Button
+\* ------------------------------------------------------------ */
+.btn {
+  display: inline-block;
+  vertical-align: middle;
+  text-align: center;
+  cursor: pointer;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+}
+/*  Button Block  */
+.btn-block {
+  display: block;
+  padding-left: 0;
+  padding-right: 0;
+}
+/* ------------------------------------------------------------ *\
+	Form Elements
+\* ------------------------------------------------------------ */
+input::-webkit-input-placeholder {
+  color: inherit;
+  opacity: 1;
+}
+input::-moz-placeholder {
+  color: inherit;
+  opacity: 1;
+}
+input:-ms-input-placeholder {
+  color: inherit;
+  opacity: 1;
+}
+input::-ms-input-placeholder {
+  color: inherit;
+  opacity: 1;
+}
+input::placeholder {
+  color: inherit;
+  opacity: 1;
+}
+textarea::-webkit-input-placeholder {
+  color: inherit;
+  opacity: 1;
+}
+textarea::-moz-placeholder {
+  color: inherit;
+  opacity: 1;
+}
+textarea:-ms-input-placeholder {
+  color: inherit;
+  opacity: 1;
+}
+textarea::-ms-input-placeholder {
+  color: inherit;
+  opacity: 1;
+}
+textarea::placeholder {
+  color: inherit;
+  opacity: 1;
+}
+input:-webkit-autofill {
+  -webkit-text-fill-color: inherit;
+  -webkit-box-shadow: 0 0 0 1000px #fff inset;
+}
+.radio {
+  position: relative;
+  overflow: hidden;
+  margin: 0;
+}
+.radio + .radio {
+  margin: 0;
+}
+.radio label {
+  display: inline-block;
+  position: relative;
+  padding: 0;
+}
+.radio label:before {
+  content: "";
+  width: 14px;
+  height: 14px;
+  background: #5bc0de;
+  display: inline-block;
+  vertical-align: middle;
+  border-radius: 50%;
+  margin: -2px 5px 0 0;
+  border: 4px solid #5bc0de;
+  -webkit-transition: background 0.3s;
+  -o-transition: background 0.3s;
+  transition: background 0.3s;
+}
+.radio input:checked ~ label:before {
+  background: #fff;
+}
+/* ------------------------------------------------------------ *\
+	Form
+\* ------------------------------------------------------------ */
+/* ------------------------------------------------------------ *\
+	List
+\* ------------------------------------------------------------ */
+[class^=list-] {
+  list-style: none outside none;
+}
+/* ------------------------------------------------------------ *\
+	Logo
+\* ------------------------------------------------------------ */
+/* ------------------------------------------------------------ *\
+	Nav
+\* ------------------------------------------------------------ */
+/* ------------------------------------------------------------ *\
+	Quote
+\* ------------------------------------------------------------ */
+.quote {
+  max-width: 1280px;
+  margin: 0 auto;
+  position: relative;
+  padding: 50px 20px;
+}
+.quote-content {
+  padding-right: 400px;
+}
+.quote-aside {
+  position: absolute;
+  top: 50px;
+  right: 20px;
+  width: 380px;
+  background: #fff;
+}
+.quote-aside h4 {
+  margin: 0;
+}
+.quote-aside td {
+  width: auto;
+  font-size: 12px;
+}
+.quote-aside td strong {
+  font-size: 14px;
+}
+.quote-aside .table > tbody > tr > td {
+  padding: 4px 8px;
+}
+.quote-page {
+  position: relative;
+  overflow: hidden;
+  max-height: 2000px;
+  -webkit-transition: max-height 0.5s ease;
+  -o-transition: max-height 0.5s ease;
+  transition: max-height 0.5s ease;
+}
+.quote-page .quote-remove-page {
+  position: absolute;
+  top: 11px;
+  right: 5px;
+  color: #d9534f;
+  font-size: 14px;
+  opacity: 0;
+  -webkit-transform: rotate(45deg);
+      -ms-transform: rotate(45deg);
+          transform: rotate(45deg);
+  -webkit-transition: opacity 0.3s;
+  -o-transition: opacity 0.3s;
+  transition: opacity 0.3s;
+}
+.quote-page-template {
+  display: none;
+}
+.quote-page-old {
+  max-height: 38px;
+  cursor: pointer;
+}
+.quote-page-old:after {
+  content: "\e134";
+  font-family: "Glyphicons Halflings";
+  position: absolute;
+  top: 11px;
+  right: 25px;
+  color: #5bc0de;
+  pointer-events: none;
+  -webkit-transition: -webkit-transform 0.3s;
+  transition: -webkit-transform 0.3s;
+  -o-transition: transform 0.3s;
+  transition: transform 0.3s;
+  transition: transform 0.3s, -webkit-transform 0.3s;
+}
+.quote-page-old .quote-page-name {
+  position: absolute;
+  top: 2px;
+  right: 45px;
+  text-align: right;
+  background: none;
+  border: none;
+  -webkit-box-shadow: none;
+          box-shadow: none;
+}
+.quote-page-old .quote-remove-page {
+  opacity: 1;
+}
+.quote-page-expanded {
+  max-height: 999px;
+  cursor: default;
+}
+.quote-page-expanded:after {
+  -webkit-transform: rotate(180deg);
+      -ms-transform: rotate(180deg);
+          transform: rotate(180deg);
+}
+.quote-page-free .table-total,
+.quote-page-free .quote-extra,
+.quote-page-free .quote-section {
+  opacity: 0.5;
+  pointer-events: none;
+}
+.quote-summary {
+  margin-top: 50px;
+  -webkit-transition: opacity 0.3s, visibility 0.3s;
+  -o-transition: opacity 0.3s, visibility 0.3s;
+  transition: opacity 0.3s, visibility 0.3s;
+}
+.quote-summary-hidden {
+  opacity: 0;
+  visibility: hidden;
+}
+.quote-summary-head {
+  margin-bottom: 10px;
+}
+.quote-summary-body {
+  margin-bottom: 20px;
+  background: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 3px;
+  padding: 10px;
+  line-height: 1.5;
+}
+.quote-summary-actions .btn {
+  position: relative;
+  outline: 0;
+}
+.quote-actions {
+  text-align: center;
+  padding-top: 20px;
+}
+.quote-hint {
+  background: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 3px;
+  padding: 5px;
+  font-size: 12px;
+  margin-top: 20px;
+  max-width: 280px;
+}
+.quote-hint h5 {
+  font-weight: bold;
+}
+.quote-hint dd,
+.quote-hint dl {
+  overflow: hidden;
+}
+.quote-hint dt {
+  float: left;
+  min-width: 40px;
+  text-align: center;
+}
+.quote-hint dd:before {
+  content: ":";
+  margin: 0 10px;
+}
+/* ------------------------------------------------------------ *\
+	Section
+\* ------------------------------------------------------------ */
+/* ------------------------------------------------------------ *\
+	Slider
+\* ------------------------------------------------------------ */
+.slider .slides {
+  list-style: none outside none;
+}
+/* ------------------------------------------------------------ *\
+	Table
+\* ------------------------------------------------------------ */
+.table > tbody > tr > td {
+  vertical-align: middle;
+}
+/* ------------------------------------------------------------ *\
+	Table quote
+\* ------------------------------------------------------------ */
+.table-quote {
+  min-width: 660px;
+}
+.table-quote-old {
+  opacity: 0.5;
+}
+.table-quote ~ .table-quote {
+  margin-top: 20px;
+}
+.table-quote ~ .table-quote th {
+  display: none;
+}
+.table-quote table {
+  margin: 0;
+}
+.table-quote .quote-template {
+  display: none;
+}
+.table-quote .quote-page-name {
+  width: 50%;
+}
+.table-quote .quote-result em {
+  display: none;
+  color: red;
+}
+.table-quote .quote-result.visible em {
+  display: inline;
+}
+.table-quote .quote-extra {
+  position: relative;
+}
+.table-quote .quote-extra.disabled {
+  pointer-events: none;
+  background: #ccc;
+  opacity: 0.5;
+}
+.table-quote .quote-extra.disabled button {
+  color: red;
+  font-weight: bold;
+}
+.table-quote th {
+  text-align: left;
+  text-transform: uppercase;
+  font-weight: bold;
+  font-size: 16px;
+}
+.table-quote td {
+  width: 25%;
+}
+.table-quote .qty-field {
+  display: inline-block;
+  width: 70px;
+  text-align: center;
+}
+.table-quote .table-total td {
+  font-weight: bold;
+}
+.table-quote .quote-name {
+  background: none;
+  border-color: transparent;
+  -webkit-box-shadow: none;
+          box-shadow: none;
+}
+.table-quote .quote-name:hover,
+.table-quote .quote-name:focus {
+  border-color: #66afe9;
+  -webkit-box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075), 0 0 8px rgba(102, 175, 233, 0.6);
+          box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075), 0 0 8px rgba(102, 175, 233, 0.6);
+}
+.table-quote .table-actions {
+  text-align: center;
+  margin-top: 10px;
+}
+/* ------------------------------------------------------------ *\
+	Widget
+\* ------------------------------------------------------------ */
+.widgets {
+  list-style: none outside none;
+}
+/* ------------------------------------------------------------ *\
+	Container
+\* ------------------------------------------------------------ */
+/* ------------------------------------------------------------ *\
+	Content
+\* ------------------------------------------------------------ */
+/* ------------------------------------------------------------ *\
+	Footer
+\* ------------------------------------------------------------ */
+/* ------------------------------------------------------------ *\
+	Header
+\* ------------------------------------------------------------ */
+/* ------------------------------------------------------------ *\
+	Main
+\* ------------------------------------------------------------ */
+/* ------------------------------------------------------------ *\
+	Shell
+\* ------------------------------------------------------------ */
+.shell {
+  max-width: 800px;
+  margin: auto;
+}
+.shell-fluid {
+  max-width: none;
+}
+/* ------------------------------------------------------------ *\
+	Sidebar
+\* ------------------------------------------------------------ */
+/* ------------------------------------------------------------ *\
+	Wrapper
+\* ------------------------------------------------------------ */
+.wrapper {
+  min-height: 100vh;
+}
+@define-placeholder clearfix {
+  content: "";
+  line-height: 0;
+  display: table;
+  clear: both;
+}
+/* ------------------------------------------------------------ *\
+	Overwrites
+\* ------------------------------------------------------------ */
